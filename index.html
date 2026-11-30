@@ -277,6 +277,7 @@ nav{display:flex;gap:24px;font-size:15px}
 .q:hover{background:var(--hall)}
 .q .tag{color:var(--brass);margin-right:14px}
 .q .len{color:var(--muted);font-variant-numeric:tabular-nums}
+.q-note{margin:0;padding:14px 4px;font-size:13px;color:var(--muted)}
 footer{font-size:13px;line-height:1.8;color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
 
 /* player */
@@ -374,7 +375,7 @@ body.stage .stage-ver{display:inline-block;margin-left:4px}
 
 <div class="wrap" id="top">
   <header>
-    <div class="brand"><b>Adagio</b><span>지금, 이 순간의 클래식</span><button class="ver" id="ver" type="button" aria-haspopup="dialog" title="업데이트 기록과 작동 원리 보기">v2.3</button></div>
+    <div class="brand"><b>Adagio</b><span>지금, 이 순간의 클래식</span><button class="ver" id="ver" type="button" aria-haspopup="dialog" title="업데이트 기록과 작동 원리 보기">v2.4</button></div>
     <nav aria-label="주 메뉴"><a href="#listen">지금 듣는 곡</a><a href="#moods" id="navMoods">상황 고르기</a><a href="#era">시대</a><a href="#basics">상식 노트</a></nav>
     <div class="ctx" id="ctx">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
@@ -402,7 +403,7 @@ body.stage .stage-ver{display:inline-block;margin-left:4px}
       <div class="rec" id="rec">
         <button class="rec-toggle" id="recBtn" type="button" aria-pressed="true">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"></path><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"></path></svg>
-          <span class="rec-name">추천 모드</span><span class="ver stage-ver" data-info role="button" tabindex="0">v2.3</span><span class="rec-state" id="recState">켜짐</span>
+          <span class="rec-name">추천 모드</span><span class="ver stage-ver" data-info role="button" tabindex="0">v2.4</span><span class="rec-state" id="recState">켜짐</span>
         </button>
         <div class="rec-why"><span id="recWhy">지금 시간에 맞춰 고르는 중이에요</span><button class="rec-loc" id="recLoc" type="button">내 위치 날씨로</button></div>
       </div>
@@ -460,13 +461,13 @@ body.stage .stage-ver{display:inline-block;margin-left:4px}
     <div class="queue" id="queue"></div>
   </section>
 
-  <footer>작곡은 모두 저작권 보호 기간이 끝난 퍼블릭 도메인 작품이에요. 연주 음원은 퍼블릭 도메인·CC0 또는 출처 표시 조건의 크리에이티브 커먼즈(CC BY, CC BY-SA, CC BY-ND)로 공개된 녹음만 사용하며, 곡마다 연주자와 라이선스를 '곡 정보'에 표시해요. 음원 출처: Internet Archive (Musopen, Open Goldberg Variations 외). 음원 파일은 원본을 그대로 쓰거나 형식만 mp3로 바꿨어요.<button class="ver-foot" type="button" data-info>Adagio v2.3 · 2026.11.29 · 업데이트 기록 보기</button><span class="dev-no" title="개발 번호">002</span></footer>
+  <footer>작곡은 모두 저작권 보호 기간이 끝난 퍼블릭 도메인 작품이에요. 연주 음원은 퍼블릭 도메인·CC0 또는 출처 표시 조건의 크리에이티브 커먼즈(CC BY, CC BY-SA, CC BY-ND)로 공개된 녹음만 사용하며, 곡마다 연주자와 라이선스를 '곡 정보'에 표시해요. 음원 출처: Internet Archive (Musopen, Open Goldberg Variations 외). 음원 파일은 원본을 그대로 쓰거나 형식만 mp3로 바꿨어요.<button class="ver-foot" type="button" data-info>Adagio v2.4 · 2026.11.30 · 업데이트 기록 보기</button><span class="dev-no" title="개발 번호">002</span></footer>
 </div>
 
 <div class="info-back" id="infoDlg" hidden>
   <div class="info" role="dialog" aria-modal="true" aria-labelledby="infoT">
     <div class="info-top">
-      <div class="info-head"><div><h2 id="infoT">Adagio v2.3</h2><p>어떻게 만들어졌고, 어떻게 움직이는지</p></div>
+      <div class="info-head"><div><h2 id="infoT">Adagio v2.4</h2><p>어떻게 만들어졌고, 어떻게 움직이는지</p></div>
         <button class="close" id="infoClose" type="button" aria-label="닫기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
       <div class="info-tabs" role="tablist">
         <button class="info-tab" role="tab" id="itH" aria-selected="true" aria-controls="ipH">업데이트 기록</button>
@@ -477,7 +478,8 @@ body.stage .stage-ver{display:inline-block;margin-left:4px}
     <div class="info-body">
       <section id="ipH" role="tabpanel" aria-labelledby="itH">
         <ol class="hist" reversed>
-          <li class="cur"><div class="v">v2.3<small>11.29</small></div><div class="rail"><i></i></div><div class="c"><h3>클래식 10곡 추가 (총 32곡)</h3><ul><li>날씨: 추운 날(비발디 「겨울」 2악장) · 더운 날(「여름」 1악장) · 바람 부는 날(멘델스존 「헤브리디스」)</li><li>기분: 설렐 때(환상 즉흥곡) · 그리울 때(이별의 왈츠) · 기쁠 때(「이탈리아」 4악장) · 힘이 필요할 때(「영웅」 폴로네즈) · 위로가 필요할 때(「오제의 죽음」)</li><li>활동: 잠들기 전(녹턴 Op.9 No.1) · 출근길(「봄」 3악장)</li><li>추천 모드가 기온(3° 이하·28° 이상)과 바람 세기도 반영</li></ul><p class="ask">클래식 10곡 더 추가</p></div></li>
+          <li class="cur"><div class="v">v2.4<small>11.30</small></div><div class="rail"><i></i></div><div class="c"><h3>다음 곡 표시 · 키보드 · 해설 바로잡기</h3><ul><li>추천 모드에서 '이어서 들을 곡'이 실제로 다음에 나올 추천 곡 3개를 보여 주도록 고침</li><li>'상황 고르기' 패널을 열면 포커스가 패널 안으로 옮겨 가고, Esc로 닫으면 버튼으로 돌아옴</li><li>산책할 때(「이탈리아」 2악장) 해설: 선율을 부르는 악기를 오보에·바순·비올라로 바로잡음</li></ul><p class="ask">주간 자동 업데이트</p></div></li>
+          <li><div class="v">v2.3<small>11.29</small></div><div class="rail"><i></i></div><div class="c"><h3>클래식 10곡 추가 (총 32곡)</h3><ul><li>날씨: 추운 날(비발디 「겨울」 2악장) · 더운 날(「여름」 1악장) · 바람 부는 날(멘델스존 「헤브리디스」)</li><li>기분: 설렐 때(환상 즉흥곡) · 그리울 때(이별의 왈츠) · 기쁠 때(「이탈리아」 4악장) · 힘이 필요할 때(「영웅」 폴로네즈) · 위로가 필요할 때(「오제의 죽음」)</li><li>활동: 잠들기 전(녹턴 Op.9 No.1) · 출근길(「봄」 3악장)</li><li>추천 모드가 기온(3° 이하·28° 이상)과 바람 세기도 반영</li></ul><p class="ask">클래식 10곡 더 추가</p></div></li>
           <li><div class="v">v2.2<small>11.29</small></div><div class="rail"><i></i></div><div class="c"><h3>여러 시간대에 어울리는 곡 · 추가 날짜</h3><ul><li>곡마다 아침·점심·저녁·밤 어울림 점수를 매겨, 한 곡이 여러 시간대에 추천될 수 있게</li><li>예: 사계 「봄」은 아침·점심·저녁에도, 쇼팽 녹턴은 저녁·밤에</li><li>시간대마다 후보가 11~20곡으로 늘고, 어울릴수록 자주 나옴</li><li>곡 목록에 곡마다 추가된 날짜·버전과 '최근 추가된 곡' 표시</li></ul><p class="ask">한 곡이 같은 시간대에만 나오지 않아도 됨, 어울리는 걸로 중복 가능 / 곡 목록에 최근 추가된 곡과 추가 날짜</p></div></li>
           <li><div class="v">v2.1<small>11.29</small></div><div class="rail"><i></i></div><div class="c"><h3>곡 목록 · 매일 다른 추천 순서</h3><ul><li>추천 모드가 시간대 후보 곡 8~9개를 매번 섞어서 재생 — 최근에 들은 곡·최근 첫 곡은 뒤로 미뤄 아침마다 다른 순서</li><li>버전 정보 화면에 '곡 목록' 탭 추가 — 총 곡 수·작곡가 수·전체 길이·추천 모드 곡 수</li><li>상황별 곡 목록과 추천 모드에서 언제 나오는지 표시, 누르면 그 곡 재생</li></ul><p class="ask">운영 중인 클래식 리스트와 추천 상황 보여주기 / 아침마다 같은 음악 리스트가 나오지 않게</p></div></li>
           <li><div class="v">v2.0<small>11.25</small></div><div class="rail"><i></i></div><div class="c"><h3>개발 번호 표시</h3><ul><li>페이지 맨 아래에 개발 번호 002를 흐리게 표시</li></ul><p class="ask">footer에 개발넘버 002 흐리게</p></div></li>
@@ -629,7 +631,7 @@ var T = [
   trivia:'소네트에는 "하늘이 우르릉거리고 우박이 곡식을 쓰러뜨린다"고 적혀 있어요. 비발디는 이것을 음표로 그대로 그렸어요.',term:'프레스토',termDef:'"매우 빠르게". 템포 표시 중 가장 빠른 축에 속해요.'},
  {id:'walk',group:'활동',label:'산책할 때',eyebrow:'걷는 속도에 맞춘 한 곡',piece:'교향곡 4번 「이탈리아」 2악장',composer:'멘델스존',composerEn:'Felix Mendelssohn',year:'1833',y:1833,era:'낭만주의',form:'교향곡',length:'약 5분 50초',
   reason:'저음이 한 걸음씩 일정하게 걸어가요. 악장 이름 "안단테"가 바로 "걷는 빠르기"라는 뜻이에요.',
-  points:[{p:0,at:'걸음',t:'첼로와 베이스가 한 걸음씩 걷는 듯한 저음을 시작해요.'},{p:.1,at:'행렬',t:'오보에와 바이올린이 조금 쓸쓸한 선율을 함께 불러요. 순례자 행렬을 떠올렸다는 해석이 많아요.'},{p:.85,at:'끝',t:'걸음이 점점 멀어지듯 여리게 사라져요.'}],
+  points:[{p:0,at:'걸음',t:'첼로와 베이스가 한 걸음씩 걷는 듯한 저음을 시작해요.'},{p:.1,at:'행렬',t:'오보에·바순·비올라가 조금 쓸쓸한 선율을 함께 불러요. 순례자 행렬을 떠올렸다는 해석이 많아요.'},{p:.85,at:'끝',t:'걸음이 점점 멀어지듯 여리게 사라져요.'}],
   trivia:'맑은 날 추천곡인 「이탈리아」 교향곡의 2악장이에요. 같은 교향곡 안에서도 악장마다 성격이 이렇게 달라요.',term:'안단테',termDef:'"걷는 빠르기로". 느리지도 빠르지도 않은, 산책하는 속도예요.'},
  {id:'drive',group:'활동',label:'운전할 때',eyebrow:'긴 길을 달리는 시간의 한 곡',piece:'중앙아시아의 초원에서',composer:'보로딘',composerEn:'Alexander Borodin',year:'1880',y:1880,era:'낭만주의',form:'교향시',length:'약 7분 40초',
   reason:'끝없는 초원을 지나가는 캐러밴을 그린 곡이에요. 멀리서 다가와 지나가고 다시 멀어지는 소리가 창밖 풍경처럼 흘러가요.',
@@ -769,12 +771,7 @@ function render(){
   t.points.forEach(function(pt,i){var d=el('div','point');d.id='pt-'+i;d.appendChild(el('span','at',pt.at));d.appendChild(el('p',null,pt.t));p.appendChild(d)});
   $('trivia').textContent=t.trivia;$('term').textContent=t.term;$('termDef').textContent=t.termDef;
   T.forEach(function(x,i){var c=$('chip-'+x.id);if(c)c.setAttribute('aria-pressed',i===idx?'true':'false')});
-  var q=$('queue');q.innerHTML='';
-  [1,2,3].forEach(function(k){var j=(idx+k)%T.length,x=T[j];
-    var b=el('button','q');b.type='button';
-    var l=el('span');l.appendChild(el('span','tag',x.label));l.appendChild(document.createTextNode(x.composer+' — '+x.piece));
-    b.appendChild(l);b.appendChild(el('span','len',ready[x.id]===false?'음원 준비 중':x.length));
-    b.onclick=function(){select(j,true)};q.appendChild(b)});
+  renderQueue();
   renderTimeline(t);
   $('nowTitle').textContent=t.composer+' — '+t.piece;
   syncAvail();
@@ -1015,6 +1012,19 @@ function recStep(d){
   if(REC.pos<0)REC.pos=REC.queue.length-1;
   var j=REC.queue[REC.pos];return j==null?idx:j;
 }
+// '이어서 들을 곡': 추천 모드가 켜져 있으면 추천 순서대로, 꺼져 있으면 곡 목록 순서대로 다음 3곡
+function renderQueue(){
+  var q=$('queue');if(!q)return;q.innerHTML='';
+  var items=[],rec=REC&&REC.on&&REC.queue.length&&REC.queue[REC.pos]===idx;
+  if(rec){for(var k=1;k<=3&&REC.pos+k<REC.queue.length;k++)items.push({j:REC.queue[REC.pos+k],pos:REC.pos+k})}
+  else{[1,2,3].forEach(function(k){items.push({j:(idx+k)%T.length,pos:null})})}
+  items.forEach(function(it){var j=it.j,x=T[j];if(!x)return;
+    var b=el('button','q');b.type='button';
+    var l=el('span');l.appendChild(el('span','tag',x.label));l.appendChild(document.createTextNode(x.composer+' — '+x.piece));
+    b.appendChild(l);b.appendChild(el('span','len',ready[x.id]===false?'음원 준비 중':x.length));
+    b.onclick=function(){if(it.pos!=null&&REC.on)REC.pos=it.pos;select(j,true)};q.appendChild(b)});
+  if(rec&&items.length<3)q.appendChild(el('p','q-note',items.length?'이 곡들이 끝나면 그때의 시간과 날씨로 다음 곡을 새로 골라요.':'이 곡이 끝나면 그때의 시간과 날씨로 다음 곡을 새로 골라요.'));
+}
 function recWhyText(){
   var d=new Date(),h=d.getHours(),s=slot(h),hh=h%12===0?12:h%12,ampm=h<12?'오전':'오후';
   var t=DAYS[d.getDay()]+' '+ampm+' '+hh+'시 · '+SLOT_KO[s];
@@ -1028,7 +1038,7 @@ function updateRecUI(){
   $('recWhy').textContent=REC.on?recWhyText():'추천 모드를 켜면 지금 시간과 날씨에 맞는 곡을 이어서 틀어 드려요';
   $('recLoc').hidden=!REC.on||REC.wxFailed||!('geolocation' in navigator)||REC.place==='내 위치';
 }
-function setRec(on){REC.on=on;if(on){REC.queue=buildRecQueue();REC.pos=0}updateRecUI()}
+function setRec(on){REC.on=on;if(on){REC.queue=buildRecQueue();REC.pos=0}updateRecUI();renderQueue()}
 function fetchWeather(){
   var c=REC.coords,u='https://api.open-meteo.com/v1/forecast?latitude='+c.lat+'&longitude='+c.lon+'&current=temperature_2m,weather_code,is_day,wind_speed_10m&timezone=auto';
   return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
@@ -1041,7 +1051,7 @@ function fetchWeather(){
     if(wi>-1&&REC.queue.indexOf(wi)<0)REC.queue.splice(Math.min(REC.pos+1,REC.queue.length),0,wi); // 날씨 곡을 다음 차례 근처에
     // 비·눈이 오고 아직 아무것도 재생하지 않았다면 그 곡을 첫 곡으로
     if((w==='rain'||w==='snow')&&REC.on&&!REC.touched&&audio.paused&&idx!==wi){REC.queue.splice(REC.queue.indexOf(wi),1);REC.queue.unshift(wi);REC.pos=0;select(wi,false)}
-    updateRecUI();
+    updateRecUI();renderQueue();
   });
 }
 $('recBtn').onclick=function(){
@@ -1077,9 +1087,13 @@ try{document.fonts&&document.fonts.ready.then(fitTitle)}catch(e){}
 function setLive(k){var p=T[idx].points[k]||T[idx].points[0];$('liveAt').textContent=p.at;$('liveText').textContent=p.t}
 // ---- 순간 바꾸기 패널 ----
 function setMoods(open){var m=$('moods');m.hidden=!open;$('moodBtn').setAttribute('aria-expanded',open?'true':'false')}
-$('moodBtn').onclick=function(){var open=$('moods').hidden;setMoods(open);if(open){try{$('moods').scrollIntoView({behavior:'smooth',block:'nearest'})}catch(e){}}};
+// 열면 포커스를 패널 안(지금 고른 상황, 없으면 닫기 버튼)으로 옮겨 키보드로 바로 고를 수 있게
+function focusMoods(){var c=document.querySelector('#groups [aria-pressed="true"]')||$('moodClose');try{c.focus({preventScroll:true})}catch(e){c.focus()}}
+$('moodBtn').onclick=function(){var open=$('moods').hidden;setMoods(open);if(open){focusMoods();try{$('moods').scrollIntoView({behavior:'smooth',block:'nearest'})}catch(e){}}};
 $('moodClose').onclick=function(){setMoods(false);$('moodBtn').focus()};
-$('navMoods').onclick=function(e){e.preventDefault();setMoods(true);try{$('moods').scrollIntoView({behavior:'smooth',block:'start'})}catch(x){}};
+$('navMoods').onclick=function(e){e.preventDefault();setMoods(true);focusMoods();try{$('moods').scrollIntoView({behavior:'smooth',block:'start'})}catch(x){}};
+// Esc 로 닫고 '상황 고르기' 버튼으로 포커스를 되돌림
+$('moods').addEventListener('keydown',function(e){if(e.key==='Escape'){e.stopPropagation();setMoods(false);$('moodBtn').focus()}});
 // ===== 태블릿 감지 · 턴테이블 눌러 재생 · 감상 화면 + 전체화면 =====
 function isTablet(){try{
   var ua=navigator.userAgent||'',touch=navigator.maxTouchPoints>1;
@@ -1174,7 +1188,7 @@ function buildSongList(){
 }
 REC.queue=buildRecQueue();if(REC.queue.length)idx=REC.queue[0];
 buildChips();select(idx,false);
-REC.pos=0;updateRecUI();fetchWeather();
+REC.pos=0;updateRecUI();renderQueue();fetchWeather();
 })();
 </script>
 
